@@ -1,0 +1,1 @@
+# Go-Trading-Bot\n\n## Overview\nEnterprise-grade trading bot implementation in Go.\n\n## Quick Start (1-Click Build)\n\n```bash\ngit clone https://github.com/skylerblue4444/Go-Trading-Bot.git\ncd Go-Trading-Bot\n# Build instructions depend on the language\n```\n

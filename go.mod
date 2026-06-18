@@ -1,0 +1,1 @@
+module go-trading-bot\n\ngo 1.21\n
